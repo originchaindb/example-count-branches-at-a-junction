@@ -1,0 +1,34 @@
+[
+  [
+    {
+      "id": "East",
+      "parent": "Fork"
+    },
+    {
+      "id": "Fork",
+      "parent": "Lake"
+    },
+    {
+      "id": "Lake",
+      "parent": null
+    },
+    {
+      "id": "North",
+      "parent": "Lake"
+    },
+    {
+      "id": "West",
+      "parent": "Fork"
+    }
+  ],
+  [
+    {
+      "parent": "Fork",
+      "branches": 2
+    },
+    {
+      "parent": "Lake",
+      "branches": 2
+    }
+  ]
+]

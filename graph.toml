@@ -1,0 +1,20 @@
+version = 1
+namespace = "unishop"
+table = "canals_graph"
+primary_key = ["id"]
+
+[[columns]]
+name = "id"
+ty = "str"
+required = true
+[[columns]]
+name = "parent"
+ty = "str"
+[[relations]]
+name = "flows_from"
+from_col = "parent"
+bidirectional = true
+[relations.target]
+namespace = "unishop"
+table = "canals_graph"
+pk = "id"
