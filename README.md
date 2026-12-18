@@ -1,6 +1,6 @@
 # Count branches at a junction
 
-**Irrigation mapping** · [Watch the animated Workbench lesson](https://originchaindb.com/university/#3404) · [Market Store](https://originchaindb.com/university/animated/market-store/index.html#count-branches-at-a-junction)
+**Irrigation mapping** · [Watch the lesson in OriginChainDB Academy](https://originchaindb.com/academy/#3404)
 
 **Where does the network split?** A map maker needs room to draw every branch. Counting incoming references tells us which points need space for more than one line.
 
